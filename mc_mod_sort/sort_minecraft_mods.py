@@ -18,13 +18,13 @@ CLIENT_ONLY_KEYWORDS = [
     'yeetusexperimentus', 'e4mc', 'titlebarchanger','sss',
     'voxy', 'sound-physics-remastered', 'satisfying_buttons', 'RPRenames',
     'onsoulfire', 'no-resource-pack-warnings', 'NoChatRestrictions', 'entity-culling', 
-    'entity_culling', 'entityculling', 'draggable_lists', 'coolrain',
-    'concentration', 'BetterAdvancements', 'SubtleEffects', 'mcef'
+    'entity_culling', 'entityculling', 'draggable_lists', 'coolrain', 
+    'BetterAdvancements', 'SubtleEffects-fabric', 'mcef'
 ]
 
 # Mods that should ALWAYS be server-side (takes precedence over client-only detection)
 SERVER_REQUIRED_KEYWORDS = [
-    'watermedia', 'watervision', 'structurize'
+    'watermedia', 'watervision', 'structurize', 'flywheel'
 ]
 
 
